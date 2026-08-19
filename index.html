@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaden Parfumeries | Plus qu'un parfum, une aura.</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #080808;
+    color: white;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(8,8,8,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(212,175,55,0.25);
+}
+
+.nav {
+    max-width: 1100px;
+    margin: auto;
+    padding: 18px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #d4af37;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 110px 20px 60px;
+    background:
+        radial-gradient(circle at 50% 35%, rgba(212,175,55,0.18), transparent 35%),
+        linear-gradient(145deg,#080808,#151515,#050505);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.badge {
+    display: inline-block;
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 12vw, 78px);
+    letter-spacing: 6px;
+    margin-bottom: 15px;
+}
+
+.gold {
+    color: #d4af37;
+}
+
+.hero p {
+    color: #cfcfcf;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #080808;
+    padding: 15px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    background: #f1d36a;
+}
+
+section {
+    padding: 80px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #999;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: linear-gradient(145deg,#171717,#0d0d0d);
+    border: 1px solid rgba(212,175,55,0.2);
+    border-radius: 18px;
+    padding: 35px 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #d4af37;
+}
+
+.icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #d4af37;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aaa;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.about {
+    background: #111;
+}
+
+.about-box {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-box p {
+    color: #bbb;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.highlight {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+.contact {
+    text-align: center;
+    background:
+        radial-gradient(circle at center,rgba(212,175,55,0.12),transparent 50%),
+        #080808;
+}
+
+.location {
+    color: #aaa;
+    margin: 15px 0 30px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background: #050505;
+    border-top: 1px solid rgba(212,175,55,0.2);
+}
+
+footer p {
+    color: #777;
+    font-size: 13px;
+}
+
+.slogan {
+    color: #d4af37;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+@media(max-width:600px) {
+    .menu a {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .hero h1 {
+        letter-spacing: 3px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="nav">
+        <div class="logo">JADEN</div>
+
+        <nav class="menu">
+            <a href="#parfums">Parfums</a>
+            <a href="#bijoux">Bijoux</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+
+        <div class="badge">PARFUMERIE • BIJOUX • ÉLÉGANCE</div>
+
+        <h1>JADEN <span class="gold">PARFUMERIES</span></h1>
+
+        <p>
+            Découvrez un univers où les fragrances rencontrent
+            l'élégance et le raffinement.
+        </p>
+
+        <p class="gold">
+            « Plus qu’un parfum, une aura. »
+        </p>
+
+        <a class="btn"
+           href="https://wa.me/237681455107?text=Bonjour%20Jaden%20Parfumeries%2C%20je%20souhaite%20passer%20une%20commande."
+           target="_blank">
+           Commander sur WhatsApp
+        </a>
+
+    </div>
+</section>
+
+<section id="parfums">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Nos <span class="gold">Parfums</span></h2>
+            <p>Des fragrances pour révéler votre personnalité.</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">🌹</div>
+                <h3>Parfums Femme</h3>
+                <p>
+                    Des fragrances élégantes, sensuelles
+                    et raffinées.
+                </p>
+
+                <a class="btn"
+                   href="https://wa.me/237681455107?text=Bonjour%20Jaden%20Parfumeries%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20les%20parfums%20femme."
+                   target="_blank">
+                   Découvrir
+                </a>
+            </div>
+
+            <div class="card">
+                <div class="icon">🖤</div>
+                <h3>Parfums Homme</h3>
+                <p>
+                    Des senteurs puissantes et distinguées
+                    pour affirmer votre présence.
+                </p>
+
+                <a class="btn"
+                   href="https://wa.me/237681455107?text=Bonjour%20Jaden%20Parfumeries%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20les%20parfums%20homme."
+                   target="_blank">
+                   Découvrir
+                </a>
+            </div>
+
+            <div class="card">
+                <div class="icon">✨</div>
+                <h3>Parfums Mixtes</h3>
+                <p>
+                    Des fragrances universelles adaptées
+                    à tous les styles.
+                </p>
+
+                <a class="btn"
+                   href="https://wa.me/237681455107?text=Bonjour%20Jaden%20Parfumeries%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20les%20parfums%20mixtes."
+                   target="_blank">
+                   Découvrir
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="bijoux" class="about">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Nos <span class="gold">Bijoux</span></h2>
+            <p>La touche parfaite pour compléter votre aura.</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">💎</div>
+                <h3>Bijoux élégants</h3>
+                <p>
+                    Découvrez notre sélection de bijoux
+                    soigneusement choisis.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">📿</div>
+                <h3>Créations</h3>
+                <p>
+                    Des bijoux personnalisés disponibles
+                    sur demande.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎁</div>
+                <h3>Packs</h3>
+                <p>
+                    Associez parfum et bijoux pour créer
+                    un cadeau unique.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="about-box">
+
+        <div class="section-title">
+            <h2>L'univers <span class="gold">Jaden</span></h2>
+        </div>
+
+        <p>
+            Jaden Parfumeries vous propose une sélection de
+            parfums et d'accessoires pensés pour celles et ceux
+            qui souhaitent laisser une empreinte.
+            <br><br>
+            Parce qu'un parfum ne se contente pas de sentir bon :
+            il raconte une histoire, révèle une personnalité
+            et laisse un souvenir.
+            <br><br>
+            <span class="highlight">
+                Plus qu’un parfum, une aura.
+            </span>
+        </p>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Commandez <span class="gold">maintenant</span></h2>
+
+            <p>
+                Notre équipe est disponible sur WhatsApp
+                pour vous accompagner.
+            </p>
+        </div>
+
+        <div class="location">
+            📍 Bertoua, Cameroun
+        </div>
+
+        <a class="btn"
+           href="https://wa.me/237681455107?text=Bonjour%20Jaden%20Parfumeries%20%F0%9F%96%A4%2C%20je%20souhaite%20passer%20une%20commande."
+           target="_blank">
+           💬 Commander sur WhatsApp
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+    <p class="slogan">« Plus qu’un parfum, une aura. »</p>
+    <p>© 2026 Jaden Parfumeries — Bertoua</p>
+</footer>
+
+</body>
+</html>
